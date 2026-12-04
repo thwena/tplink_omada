@@ -14,7 +14,7 @@ This custom component skips both known-client and connected-client API coordinat
 
 1. In HACS, open **Integrations**.
 2. Open the menu and choose **Custom repositories**.
-3. Add `https://github.com/thwena/ha-omada-poe` as an **Integration**.
+3. Add `https://github.com/thwena/tplink_omada` as an **Integration**.
 4. Install **TP-Link Omada PoE (No Client Tracking)**.
 5. Restart Home Assistant.
 6. Add the integration from **Settings → Devices & services**.
