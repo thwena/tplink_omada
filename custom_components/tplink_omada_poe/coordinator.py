@@ -170,7 +170,7 @@ class OmadaDevicesCoordinator(OmadaCoordinator[OmadaListDevice]):
         omada_client: OmadaSiteClient,
     ) -> None:
         """Initialize my coordinator."""
-        super().__init__(hass, config_entry, omada_client, "DeviceList", POLL_CLIENTS)
+        super().__init__(hass, config_entry, omada_client, "DeviceList", POLL_DEVICES)
 
     @override
     async def poll_update(self) -> dict[str, OmadaListDevice]:

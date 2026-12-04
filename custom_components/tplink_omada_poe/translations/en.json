@@ -1,21 +1,21 @@
 {
   "config": {
     "abort": {
-      "already_configured": "[%key:common::config_flow::abort::already_configured_device%]",
+      "already_configured": "This device is already configured.",
       "device_mismatch": "Please ensure you reauthenticate the same controller."
     },
     "error": {
-      "cannot_connect": "[%key:common::config_flow::error::cannot_connect%]",
-      "invalid_auth": "[%key:common::config_flow::error::invalid_auth%]",
+      "cannot_connect": "Failed to connect to the Omada controller.",
+      "invalid_auth": "Invalid username or password.",
       "no_sites_found": "No sites found which the user can manage.",
-      "unknown": "[%key:common::config_flow::error::unknown%]",
+      "unknown": "Unexpected error.",
       "unsupported_controller": "Omada controller version not supported."
     },
     "step": {
       "reauth_confirm": {
         "data": {
-          "password": "[%key:common::config_flow::data::password%]",
-          "username": "[%key:common::config_flow::data::username%]"
+          "password": "Password",
+          "username": "Username"
         },
         "data_description": {
           "password": "Password for the Omada controller user.",
@@ -35,10 +35,10 @@
       },
       "user": {
         "data": {
-          "host": "[%key:common::config_flow::data::host%]",
-          "password": "[%key:common::config_flow::data::password%]",
-          "username": "[%key:common::config_flow::data::username%]",
-          "verify_ssl": "[%key:common::config_flow::data::verify_ssl%]"
+          "host": "Controller address",
+          "password": "Password",
+          "username": "Username",
+          "verify_ssl": "Verify SSL certificate"
         },
         "data_description": {
           "host": "URL of the management interface of your TP-Link Omada controller.",
@@ -73,9 +73,9 @@
         "name": "Device status",
         "state": {
           "adopt_failed": "Adopt failed",
-          "connected": "[%key:common::state::connected%]",
-          "disconnected": "[%key:common::state::disconnected%]",
-          "error": "[%key:common::state::error%]",
+          "connected": "Connected",
+          "disconnected": "Disconnected",
+          "error": "Error",
           "heartbeat_missed": "Heartbeat missed",
           "isolated": "Isolated",
           "managed_externally": "Managed externally",
