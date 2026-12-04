@@ -17,5 +17,7 @@
   "quality_scale": "bronze",
   "requirements": [
     "tplink-omada-client==1.5.14"
-  ]
+  ],
+  "issue_tracker": "https://github.com/thwena/tplink_omada/issues",
+  "version": "0.1.0"
 }
