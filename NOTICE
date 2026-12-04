@@ -1,0 +1,3 @@
+This project contains code adapted from the TP-Link Omada integration in Home Assistant Core.
+Original project: https://github.com/home-assistant/core/tree/dev/homeassistant/components/tplink_omada
+Home Assistant Core is licensed under the Apache License, Version 2.0. See LICENSE.

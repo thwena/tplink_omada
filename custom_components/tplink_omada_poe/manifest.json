@@ -1,0 +1,21 @@
+{
+  "domain": "tplink_omada_poe",
+  "name": "TP-Link Omada PoE (No Client Tracking)",
+  "categories": [
+    "computers_network.routers_network"
+  ],
+  "codeowners": [
+    "@thwena"
+  ],
+  "config_flow": true,
+  "connectivity": [
+    "network"
+  ],
+  "documentation": "https://github.com/thwena/ha-omada-poe",
+  "integration_type": "hub",
+  "iot_class": "local_polling",
+  "quality_scale": "bronze",
+  "requirements": [
+    "tplink-omada-client==1.5.14"
+  ]
+}
